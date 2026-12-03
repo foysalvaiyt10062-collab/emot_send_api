@@ -12,10 +12,10 @@ app = Flask(__name__)
 xK = b'Yg&tc%DEuh6%Zc^8'
 xV = b'6oyZDr22E3ychjM%'
 SOCKET_TIMEOUT = 10
-JOIN_WAIT = 3.0
-AUTH_WAIT = 0.5
-DANCE_WAIT = 1.5
-EXIT_WAIT = 0.5
+JOIN_WAIT = 0.99
+AUTH_WAIT = 0.3
+DANCE_WAIT = 0.5
+EXIT_WAIT = 0.1
 
 # Protobuf Helpers (আপনার আগের কোড থেকে)
 def EnV_VaRiAnT(n):
